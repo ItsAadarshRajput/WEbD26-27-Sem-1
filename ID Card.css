@@ -1,0 +1,67 @@
+<html><html>
+<head>
+<title>College ID Card</title><style>
+body {
+    font-family: Arial;
+    background: #eee;
+}
+
+.card {
+    width: 700px;
+    margin: 30px auto;
+    background: white;
+    border: 2px solid #333;
+}
+
+.header {
+    background: maroon;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.details {
+    padding: 20px;
+    line-height: 2;
+}
+
+.photo {
+    float: right;
+    width: 120px;
+    height: 140px;
+    border: 2px solid black;
+    text-align: center;
+    line-height: 140px;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+}
+</style></head><body><div class="card"><div class="header">
+    <h1>ABES Engineering College</h1>
+    <p>(Autonomous College)</p>
+    <p>(College Code- 032)</p>
+</div>
+
+<div class="details">
+
+    <div class="photo">img</div>
+
+    <p>Session: 2026-2027</p>
+    <p>Admission No: 2026B01011082</p>
+    <p>Name: Aadarsh Kumar Singh</p>
+    <p>Father's Name: Yahvant Singh</p>
+    <p>Course: B.Tech CSE</p>
+    <p>Day Scholar/Hosteller: Day Scholar</p>
+    <p>Issuing Date: 06/08/2026</p>
+
+</div>
+
+<div class="footer">
+    <hr>
+    <p>Authorised Signatory</p>
+</div>
+
+</div></body>
+</html>
